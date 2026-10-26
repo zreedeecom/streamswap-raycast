@@ -10,18 +10,18 @@
 
 ## 2. Diseñar el icono
 
-- [ ] Crear un icono de 512x512 píxeles en formato PNG
-- [ ] Guardarlo en `assets/icon.png` (reemplaza el placeholder actual)
-- [ ] Fondo con color sólido o gradiente, símbolo claro (flechas de swap + nota musical, por ejemplo)
-- [ ] Tip: Raycast recomienda íconos simples con buen contraste sobre fondos claros y oscuros
+- [x] Crear un icono de 512x512 píxeles en formato PNG
+- [x] Guardarlo en `assets/icon.png` (reemplaza el placeholder actual)
+- [x] Fondo con color sólido o gradiente, símbolo claro (flechas de swap + nota musical, por ejemplo)
+- [x] Tip: Raycast recomienda íconos simples con buen contraste sobre fondos claros y oscuros
 
 ## 3. Registrarte como desarrollador en Raycast
 
-- [ ] Crea una cuenta en https://www.raycast.com si no la tienes
-- [ ] Ve a https://www.raycast.com/account y verifica tu username
-- [ ] Actualiza el campo `"author"` en `package.json` con tu username exacto de Raycast
+- [x] Crea una cuenta en https://www.raycast.com si no la tienes
+- [x] Ve a https://www.raycast.com/account y verifica tu username
+- [x] Actualiza el campo `"author"` en `package.json` con tu username exacto de Raycast
   - Actualmente dice `"luishermosillo"` — cámbialo si tu usuario es diferente
-- [ ] Ejecuta `npm run lint` y verifica que ya no sale el error de autor inválido
+- [x] Ejecuta `npm run lint` y verifica que ya no sale el error de autor inválido
 
 ## 4. Odesli / song.link — API Key (opcional pero recomendado)
 

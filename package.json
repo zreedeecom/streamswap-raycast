@@ -4,7 +4,7 @@
   "title": "StreamSwap",
   "description": "Convert music links between Spotify, Tidal, and YouTube Music instantly",
   "icon": "icon.png",
-  "author": "luishermosillo",
+  "author": "luis_gimenez",
   "license": "MIT",
   "platforms": ["macOS"],
   "categories": ["Media"],
